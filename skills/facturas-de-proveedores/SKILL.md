@@ -17,11 +17,16 @@ Averigua tres cosas. Si ya las sabes (por la memoria de la empresa o por esta co
 - **Qué periodo.** Lo que diga la persona. Si dice «las de esta semana», de lunes a hoy. Si no dice nada: desde la última
   factura apuntada en la hoja.
 - **Dónde se apuntan.** La hoja de cálculo o la app que ya usa la empresa para las compras. Si no lo sabes, pregunta. No
-  crees una hoja nueva sin que te lo pidan.
+  crees una hoja nueva sin que te lo pidan. Mientras no lo sepas, sigue: lee, comprueba y prepara la tabla con las
+  columnas de abajo; el destino solo hace falta para escribir.
+
+Si la empresa ya tiene criterios guardados (qué se apunta, en qué moneda, con qué documento), mandan sobre esta
+habilidad.
 
 ## 2. Leer cada factura
 
-De cada documento saca estos datos, tal como aparecen:
+Si la factura llega por correo, lee el PDF adjunto, no solo el texto del mensaje. De cada documento saca estos datos, tal
+como aparecen:
 
 | Dato | Nota |
 | --- | --- |
@@ -33,6 +38,7 @@ De cada documento saca estos datos, tal como aparecen:
 | IVA | Tipo y cuota de cada base |
 | Retención | Si la hay, porcentaje e importe |
 | Total | El importe a pagar |
+| Moneda | Si no es euros, anótala; no conviertas sin el cargo real del banco |
 | Forma de pago | Domiciliación, transferencia, tarjeta… y la cuenta, si viene |
 
 Lee el documento entero, incluidas las páginas de detalle. Si un dato no aparece, escribe «no consta». Si no se lee,

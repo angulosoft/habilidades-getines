@@ -18,6 +18,8 @@ Tú no calculas impuestos ni presentas nada. Reúnes, ordenas, compruebas y resu
   carpeta del trimestre anterior. Si no hay nada, usa la lista de abajo y pregunta si falta algo.
 - **Cómo lo quiere.** Carpeta compartida, hoja de cálculo, correo con adjuntos… Igual que la vez anterior, si lo sabes.
 
+Si la empresa ya tiene criterios guardados o una habilidad propia para sus impuestos o su facturación, mandan sobre esta.
+
 ## 2. Reunir
 
 Busca en Recursos, en la app o la hoja de facturación, en las hojas de compras y gastos y en el correo, si está
@@ -33,7 +35,10 @@ conectado:
 ## 3. Comprobar
 
 - **Numeración de las emitidas:** que sea correlativa. Señala huecos («falta la 2025/041») y saltos de serie.
-- **Fechas:** todo dentro del trimestre. Lo de fuera va aparte con su fecha.
+- **Fechas:** todo dentro del trimestre. Lo de fuera va aparte con su fecha. Señala también las fechas imposibles (un 31
+  de junio) y los años que no pegan con la numeración: una factura mal fechada se cae del trimestre sin que nadie lo vea.
+- **Dos fuentes que no coinciden:** si la app de facturación y una hoja dicen cosas distintas, toma como buena la que la
+  empresa use como principal (pregunta si no lo sabes) y enseña las diferencias.
 - **Duplicados:** la misma factura dos veces, en carpetas distintas o con nombres distintos.
 - **Justificantes:** cada línea de la hoja con su documento, y cada documento en la hoja.
 - **Que cuadren:** base + IVA − retención = total en cada factura.

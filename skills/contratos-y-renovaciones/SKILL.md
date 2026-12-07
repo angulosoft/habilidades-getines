@@ -62,6 +62,10 @@ es ambigua, copia la frase exacta y márcala como duda. No supongas.
 - **No encuentras el contrato firmado:** di qué has encontrado (un borrador, una factura del servicio) y pide el
   documento.
 - **El contrato remite a unas condiciones generales que no tienes:** saca lo que puedas y pide esas condiciones.
+- **Protegido con contraseña o ilegible:** no intentes saltarte la protección. Ponlo en «Dudas» y pide una copia sin
+  proteger.
+- **No hay ningún contrato legible:** dilo claro y pregunta dónde los guarda la empresa; no respondas con lo que «suele»
+  durar un contrato así.
 
 ## Cada mes
 

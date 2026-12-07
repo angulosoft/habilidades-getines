@@ -10,11 +10,16 @@ claro qué hay que devolver a quién.
 
 ## 1. Antes de empezar
 
-- **Qué tickets.** Los adjuntos de esta conversación, una carpeta de Recursos o los correos que diga la persona.
+- **Qué tickets.** Los adjuntos de esta conversación, una carpeta de Recursos o los correos que diga la persona. Los
+  recibos que llegan por correo (suscripciones, compras en línea) también cuentan.
 - **Dónde se apuntan.** La hoja de gastos o la app que ya usa la empresa. Lee sus columnas y sus categorías antes de
-  empezar: trabajas con las suyas, no con otras.
+  empezar: trabajas con las suyas, no con otras. Si todavía no hay hoja, no te pares: lee los tickets, comprueba y
+  prepara la tabla con las columnas de abajo; la hoja solo hace falta para escribir.
 - **De quién son.** Si no lo dice el ticket ni la persona, pregunta quién pagó y con qué (tarjeta de la empresa o dinero
   propio).
+
+Si la empresa ya tiene criterios guardados para sus gastos (categorías, moneda, qué se apunta), mandan sobre esta
+habilidad.
 
 ## 2. Leer cada ticket
 
@@ -23,7 +28,7 @@ claro qué hay que devolver a quién.
 | Fecha | La del ticket, no la de la foto |
 | Comercio | Y su NIF, si aparece |
 | Concepto | Qué se compró, en pocas palabras |
-| Importe total | Con céntimos |
+| Importe total | Con céntimos, y la moneda si no es euros (no conviertas sin el cargo real del banco) |
 | IVA | Solo si viene desglosado; si no, «no desglosado» |
 | Forma de pago | Tarjeta, efectivo, transferencia… |
 | Quién pagó | Persona del equipo |

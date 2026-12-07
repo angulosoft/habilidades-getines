@@ -63,6 +63,9 @@ están.
 ## Si falta algo
 
 - **Escaneo malo o foto torcida:** saca lo que se lee, marca el resto y pide una copia mejor.
+- **Protegido con contraseña:** no intentes saltarte la protección. Pide una copia sin proteger, mejor que la contraseña
+  por la conversación.
+- **El mismo documento varias veces:** compáralos y trabaja con uno; di que eran copias.
 - **Idioma extranjero:** saca los datos en su idioma y añade la traducción al lado.
 - **No sabes qué datos quiere:** usa la tabla por tipo y pregunta al final si falta alguno; no preguntes antes de
   empezar.
